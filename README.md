@@ -37,8 +37,7 @@ npm run send-webhook
 | --- | --- |
 | `index.html` | صفحة Lonora كاملة: الجزء الداكن (أسلوب openbot.run) ثم الجزء الفاتح (أسلوب moonstone.chat) ثم الختام |
 | `lonora/lonora.css` و`lonora/lonora.js` | ستايل الصفحة وكل التفاعلات، والخطوط في `lonora/fonts/` |
-| `myclaw.html` | النسخة القديمة من واجهة myclaw.ai (محفوظة كما هي) |
-| `skydive-reference/` و`site-assets/` | ملفات نسخة myclaw القديمة |
+| `myclaw/` | نسخة مستقلة من موقع myclaw.ai: `myclaw/index.html` مع كل أصوله (`site-assets/`، `skydive-reference/`، `providers/` وغيرها) |
 | `shots/` | لقطات شاشة للصفحة (سطح المكتب والهاتف) |
 
 ## الأقسام — كلها تعمل
@@ -65,7 +64,7 @@ npm run send-webhook
 
 | المجلد | الموقع الأصلي | التشغيل |
 |---|---|---|
-| `myclaw.html` + `site-assets/` + `skydive-reference/` + بقية الأصول | myclaw.ai | `python3 -m http.server` من جذر المشروع ثم افتح `/myclaw.html` |
+| `myclaw/` | myclaw.ai | `cd myclaw && python3 -m http.server` ثم افتح `http://localhost:8000/` |
 | `openbot/` | openbot.run | `cd openbot && python3 -m http.server` ثم افتح `http://localhost:8000/` |
 | `moonstone/` | moonstone.chat | `cd moonstone && python3 -m http.server` ثم افتح `http://localhost:8000/` |
 
