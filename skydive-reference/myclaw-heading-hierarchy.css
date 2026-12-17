@@ -1,0 +1,41 @@
+/* Shared chapter scale overrides the source scene's tag-specific typography. */
+:is(#any-agent,#any-agent-team,#any-model,#one-memory,#anytime,#cloud-computer,#anywhere,#tools,#any-task,#slack,#data-tools) .home-chapter-title[data-heading-level],
+:where([data-integration-detail]) h2{
+  font-family:var(--font-display);
+  font-size:var(--chapter-title-size);
+  line-height:var(--chapter-title-leading);
+  font-weight:500;
+  letter-spacing:-.01em;
+  color:var(--color-v2-title,var(--text-primary));
+  margin:0;
+}
+.home-chapter-title,:where([data-integration-detail]) h2{--chapter-title-size:46px;--chapter-title-leading:54px}
+:is(#any-agent,#any-agent-team,#any-model,#one-memory,#anytime,#cloud-computer,#anywhere,#tools,#any-task,#slack,#data-tools) .home-chapter-copy{gap:20px}
+:is(#any-agent,#any-agent-team,#any-model,#one-memory,#anytime,#cloud-computer,#anywhere,#tools,#any-task,#slack,#data-tools) .home-chapter-description{
+  font-family:var(--font-sans);
+  font-size:18px;
+  line-height:28px;
+  font-weight:400;
+  color:var(--color-text-muted);
+  margin:0;
+}
+@media(600px <= width < 900px){
+  .home-chapter-title,:where([data-integration-detail]) h2{--chapter-title-size:36px;--chapter-title-leading:44px}
+}
+@media(width < 600px){
+  .home-chapter-title,:where([data-integration-detail]) h2{--chapter-title-size:30px;--chapter-title-leading:38px}
+  :is(#any-agent,#any-agent-team,#any-model,#one-memory,#anytime,#cloud-computer,#anywhere,#tools,#any-task,#slack,#data-tools) .home-chapter-description{font-size:16px;line-height:24px}
+}
+
+/* Keep stacked chapter introductions on the same center line as their content. */
+@media(width < 1280px){
+  #anywhere .home-chapter-copy{align-items:center;text-align:center}
+  #anywhere .home-chapter-copy>.ma-chapter-pill{align-self:center!important}
+  #anywhere .home-chapter-copy>div{justify-content:center;order:1}
+}
+@media(width < 900px){
+  #templates .home-measure>header{align-items:center;text-align:center}
+}
+#customer-stories>header{text-align:center}
+#faq>.mf-label,#faq>h2{text-align:center}
+#faq>h2{margin-inline:auto}

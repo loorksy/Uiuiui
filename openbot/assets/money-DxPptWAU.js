@@ -1,0 +1,1 @@
+function e(e,t,n){let r=t%100==0;return e.number(t/100,{style:`currency`,currency:n.toUpperCase(),currencyDisplay:`narrowSymbol`,minimumFractionDigits:r?0:2,maximumFractionDigits:r?0:2})}export{e as t};

@@ -1,0 +1,275 @@
+@import url('./myclaw-slack-artifacts.css?v=home-v4-20261012');
+.ms-chapter{padding:110px 28px 120px;color:var(--color-v2-title);position:relative;--ms-accent:var(--color-skydive-blue);--ms-success:var(--color-skydive-green);--ms-warning:var(--color-skydive-orange)}
+.ms-chapter *{box-sizing:border-box}.ms-heading{margin:0 auto 54px!important;max-width:1080px!important}.ms-heading p{max-width:640px!important}
+.ms-workspace{position:relative;display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1180px;margin:auto;border:1px solid var(--color-v2-line-strong);border-radius:20px;overflow:hidden;background:var(--color-marketing-card);box-shadow:0 28px 80px color-mix(in srgb,var(--color-marketing-ground) 50%,transparent),0 0 0 9px color-mix(in srgb,var(--color-v2-line) 25%,transparent)}
+.ms-sidebar{border-right:1px solid var(--color-v2-line);background:var(--color-marketing-raised)}.ms-workspace-name{height:56px;display:flex;align-items:center;gap:10px;padding:0 20px;border-bottom:1px solid var(--color-v2-line);font-size:18px;font-weight:650;letter-spacing:-.5px}.ms-workspace-name>span{font-size:16px;font-weight:400;color:var(--color-text-subtle)}.ms-channel-label{display:flex;align-items:center;gap:8px;padding:18px 18px 7px;font-size:13px;color:var(--color-text-muted)}.ms-channel-list{display:grid;gap:0;padding:0 10px;position:relative}.ms-channel{display:flex;align-items:center;gap:9px;min-height:30px;padding:4px 16px;font:inherit;font-size:15px;text-align:start;white-space:nowrap;border:0;border-radius:5px;color:var(--color-text-muted);background:transparent;cursor:pointer;transition:background .2s,color .2s}.ms-channel-hash{display:inline-flex;align-items:center;justify-content:center;width:16px;flex:none;font-size:17px;font-weight:400;line-height:1}.ms-channel:hover{background:var(--color-v2-line)}.ms-channel[aria-pressed=true]{background:var(--ms-accent);color:var(--color-marketing-ground);font-weight:600}.ms-channel:focus-visible{outline:2px solid var(--color-v2-title);outline-offset:-3px}.ms-team{padding-bottom:24px}.ms-team .ms-channel-label{padding-top:20px}.ms-teammate{display:flex;align-items:center;gap:9px;padding:4px 26px;color:var(--color-text-muted);font-size:13px}.ms-mini-avatar{width:20px;height:20px;border-radius:4px}.ms-online{width:5px;height:5px;background:var(--ms-success);border-radius:50%;margin-left:auto}
+.ms-chat{min-width:0;display:flex;flex-direction:column}.ms-chat-header{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 28px;border-bottom:1px solid var(--color-v2-line)}.ms-channel-title{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:650}.ms-header-actions{display:flex;align-items:center;gap:12px}.ms-slack-badge{display:flex;align-items:center;gap:8px;padding:8px 15px;border-radius:24px;background:var(--color-marketing-raised);border:1px solid var(--color-v2-line);font-size:13px;white-space:nowrap}.ms-slack-logo{width:21px;height:21px}
+.ms-messages{padding:24px 28px 12px;min-height:490px;flex:1}.ms-message{display:flex;gap:12px}.ms-avatar{width:40px;height:40px;flex:none;border-radius:9px;object-fit:cover}.ms-human{display:grid;place-items:center;font-size:12px;font-weight:650;letter-spacing:.03em;background:color-mix(in srgb,var(--color-skydive-blue) 22%,var(--color-marketing-raised));color:var(--color-skydive-blue)}.ms-human-1{background:color-mix(in srgb,var(--color-skydive-pink) 18%,var(--color-marketing-raised));color:var(--color-skydive-pink)}.ms-human-2{background:color-mix(in srgb,var(--color-skydive-orange) 18%,var(--color-marketing-raised));color:var(--color-skydive-orange)}.ms-human-3{background:color-mix(in srgb,var(--color-skydive-green) 18%,var(--color-marketing-raised));color:var(--color-skydive-green)}.ms-message-body{min-width:0;flex:1}.ms-meta{display:flex;align-items:center;gap:8px;min-height:22px}.ms-meta strong{font-size:15px;font-weight:650}.ms-time{font-size:12px;color:var(--color-text-subtle)}.ms-app{font-size:9px;line-height:15px;padding:0 4px;border-radius:3px;color:var(--color-text-muted);background:var(--color-v2-line)}.ms-request,.ms-reply{font-size:15px;line-height:1.6;margin:3px 0 0;max-width:740px;color:var(--color-v2-body)}.ms-mention{color:var(--ms-accent);background:color-mix(in srgb,var(--ms-accent) 14%,transparent);border-radius:3px;padding:1px 3px}.ms-agent-message{margin-top:24px;opacity:0;transform:translateY(10px);transition:opacity .35s,transform .45s cubic-bezier(.22,1,.36,1)}.ms-typing{display:flex;align-items:center;gap:10px;position:absolute;max-width:calc(100% - 80px);min-height:36px;font-size:12px;color:var(--color-text-muted);opacity:0}.ms-working-tools{display:flex;flex:none}.ms-working-tools .ms-tool-icon{width:24px;height:24px;padding:3px;margin-right:-3px;background:var(--color-marketing-raised);border:1px solid var(--color-v2-line);border-radius:7px}.ms-dots{letter-spacing:3px}.ms-reply{opacity:0;transition:opacity .3s}
+.ms-attachment-name{display:flex;align-items:center;gap:7px;margin:14px 0 10px;color:var(--ms-accent);font-size:12px;opacity:0;transition:opacity .3s;overflow-wrap:anywhere}.ms-preview-label{color:var(--color-text-subtle);margin-left:auto;font-size:10px;flex:none}.ms-reactions{display:flex;gap:6px;margin-top:10px;opacity:0;transform:translateY(5px);transition:opacity .4s,transform .4s}.ms-reaction{border:1px solid var(--color-v2-line);border-radius:20px;font-size:11px;padding:3px 9px;background:var(--color-marketing-raised)}
+.ms-chapter:not([data-phase=request]) .ms-agent-message{opacity:1;transform:none}.ms-chapter[data-phase=working] .ms-typing{opacity:1}.ms-chapter:is([data-phase=result],[data-phase=complete]) :is(.ms-reply,.ms-attachment-name,.ms-result,.ms-reveal-row){opacity:1;transform:none}.ms-chapter[data-phase=complete] .ms-reactions{opacity:1;transform:none}.ms-chapter:is([data-phase=result],[data-phase=complete]) .ms-bar{transform:scaleX(1)}.ms-chapter:is([data-phase=result],[data-phase=complete]) .ms-chart-current{stroke-dashoffset:0}
+@media(max-width:900px){.ms-workspace{grid-template-columns:175px minmax(0,1fr)}.ms-workspace-name{padding:0 19px}.ms-messages{padding:22px 20px 12px}.ms-chat-header{padding:0 20px}.ms-request,.ms-reply{font-size:14px}.ms-slack-badge{padding:7px 11px}.ms-channel{font-size:14px;gap:9px}}
+@media(max-width:640px){.ms-chapter{padding:90px 18px}.ms-heading{margin-bottom:36px!important}.ms-workspace{display:flex;flex-direction:column;border-radius:14px}.ms-sidebar{border-right:0;border-bottom:1px solid var(--color-v2-line);padding:8px}.ms-workspace-name,.ms-sidebar>.ms-channel-label,.ms-team{display:none}.ms-channel-list{display:flex;gap:4px;overflow-x:auto;padding:2px;scrollbar-width:none}.ms-channel-list::-webkit-scrollbar{display:none}.ms-channel{min-height:44px;flex:none;font-size:13px;padding:10px 12px;gap:5px}.ms-channel-hash{font-size:15px}.ms-chat-header{height:58px;padding:0 15px;gap:8px}.ms-channel-title{font-size:16px}.ms-header-actions{gap:0}.ms-slack-badge{font-size:11px;padding:6px 9px;border:0;background:transparent}.ms-slack-logo{width:18px;height:18px}.ms-messages{padding:20px 14px 12px;min-height:580px}.ms-message{gap:9px}.ms-avatar{width:31px;height:31px;border-radius:7px}.ms-human{font-size:10px}.ms-meta{gap:5px;flex-wrap:wrap;line-height:1.2}.ms-meta strong{font-size:12px}.ms-time{font-size:10px}.ms-request,.ms-reply{font-size:13px;line-height:1.6}.ms-agent-message{margin-top:22px}.ms-attachment-name{font-size:10px;gap:5px;margin-top:12px}.ms-preview-label{display:none}.ms-typing{gap:7px;font-size:11px;max-width:calc(100% - 54px);flex-wrap:wrap}.ms-dots{display:none}}
+@media(prefers-reduced-motion:reduce){.ms-chapter *{transition:none!important;animation:none!important}}
+
+.ms-reaction-count{display:inline-block;font-variant-numeric:tabular-nums}
+.ms-count-bump{animation:ms-count-bump .3s ease-out}
+@keyframes ms-count-bump{0%{transform:translateY(3px) scale(.85);opacity:.55}45%{transform:translateY(-2px) scale(1.18);opacity:1}100%{transform:none;opacity:1}}
+.ms-messages{position:relative}.ms-measure{position:absolute;visibility:hidden;pointer-events:none;inset:0 auto auto 0}
+.ms-heading{display:flex;flex-direction:column;align-items:center}.ms-attachment-name{max-width:660px}
+
+.ms-chevron{display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:-3px 2px 0 3px;flex:none}.ms-disclosure{width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;flex:none}.ms-channel-title .ms-chevron{opacity:.65}
+
+/* Keep the section readable as one presentation on laptop-sized screens. */
+@media(min-width:641px){
+  .ms-chapter{padding:88px 28px 32px}
+  .ms-heading{margin-bottom:28px!important}
+  .ms-heading p{max-width:720px!important}
+  .ms-messages{padding:18px 24px 18px;min-height:0}
+  .ms-agent-message{margin-top:16px}
+  .ms-request,.ms-reply{font-size:14px;line-height:1.5}
+  .ms-attachment-name{margin:10px 0 8px}
+
+  .ms-artifact{padding:14px 18px 0}
+  .ms-artifact h3{font-size:19px;margin:4px 0 12px}
+  .ms-dashboard{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;padding-bottom:14px}
+  .ms-chart svg{max-height:135px}
+  .ms-chart-legend{margin-top:9px;gap:10px}
+  .ms-metrics{grid-template-columns:1fr 1fr;gap:6px}
+  .ms-metric{padding:9px;gap:4px}
+  .ms-metric strong{font-size:21px}
+  .ms-onboarding-person{padding-bottom:8px}
+  .ms-deliverable{padding:8px 0}
+  .ms-artifact-footer{margin-top:10px;padding:8px 0}
+  .ms-finance-summary{margin-bottom:10px}
+  .ms-finance-summary .ms-metric{padding:10px}
+  .ms-exception{padding:8px 0}
+  .ms-budget{margin-bottom:12px}
+  .ms-budget strong{font-size:34px}
+  .ms-bar-row{margin-top:10px}
+  .ms-merge-diagram{padding:4px 0 10px}
+  .ms-merge-input,.ms-merge-output{padding:10px 8px}
+  .ms-merge-input strong,.ms-merge-output strong{font-size:34px}
+  .ms-support-row{padding:7px 0}
+  .ms-code-meta,.ms-code{margin-left:-18px;margin-right:-18px}
+}
+@media(min-width:641px){
+  .ms-artifact{line-height:1.35}
+  .ms-artifact h3{margin-bottom:10px}
+  .ms-onboarding-person{font-size:11px;padding-bottom:6px}
+  .ms-person-initials{width:26px;height:26px}
+  .ms-deliverable{padding:7px 0}
+  .ms-deliverable>div{gap:2px}
+  .ms-chart svg{max-height:110px}
+  .ms-metric{padding:8px;gap:3px}
+  .ms-metric strong{font-size:20px}
+  .ms-merge-input,.ms-merge-output{gap:5px;padding:8px}
+  .ms-merge-input strong,.ms-merge-output strong{font-size:30px}
+  .ms-artifact-footer{margin-top:8px;padding:7px 0}
+}
+@media(min-width:641px){
+  .ms-chapter{padding-bottom:16px}
+  .ms-heading{margin-bottom:18px!important}
+  .ms-messages{padding-top:12px;padding-bottom:10px}
+
+}
+@media(min-width:641px){
+  .ms-workspace{max-width:1040px;grid-template-columns:168px minmax(0,1fr)}
+  .ms-chapter{padding-left:48px;padding-right:48px}
+  .ms-workspace-name{font-size:16px;padding:0 18px}
+  .ms-messages{padding-left:18px;padding-right:18px}
+  .ms-chat-header{padding:0 18px;height:48px}
+  .ms-workspace-name{height:48px}
+  .ms-artifact{padding-top:12px}
+  .ms-artifact h3{font-size:18px;margin-bottom:8px}
+  .ms-artifact-footer{font-size:10px;line-height:1.35}
+  .ms-deliverable strong,.ms-deliverable div>span{line-height:1.35}
+  .ms-deliverable{padding:6px 0}
+  .ms-onboarding-person{line-height:1.35}
+  .ms-exception{padding:6px 0;line-height:1.35}
+  .ms-finance-summary .ms-metric strong{font-size:24px}
+  .ms-budget{margin-bottom:8px}
+  .ms-budget strong{font-size:30px}
+  .ms-merge-diagram{padding-bottom:6px}
+  .ms-support-row,.ms-issue{line-height:1.35;padding:6px 0}
+  .ms-channel{font-size:14px}
+}
+/* Compact desktop previews: use horizontal space for the result summaries. */
+@media(min-width:641px){
+  .ms-chapter{padding-top:80px}
+  .ms-messages{padding-top:10px;padding-bottom:10px}
+  .ms-agent-message{margin-top:12px}
+  .ms-avatar{width:32px;height:32px;border-radius:7px}
+  .ms-message{gap:10px}
+  .ms-request,.ms-reply{font-size:13px;line-height:1.45}
+  .ms-meta{min-height:18px}.ms-meta strong{font-size:13px}
+  .ms-attachment-name{margin:7px 0 6px;font-size:11px}
+  .ms-artifact{padding:10px 14px 0}
+  .ms-artifact h3{font-size:16px;margin:3px 0 7px}
+  .ms-artifact-footer{margin-top:6px;padding:6px 0;font-size:9px}
+  .ms-dashboard{gap:12px;padding-bottom:10px}
+  .ms-chart svg{max-height:90px}
+  .ms-chart-title{font-size:10px;margin-bottom:4px}
+  .ms-chart-legend{margin-top:5px}
+  .ms-metric{padding:6px;gap:2px}
+  .ms-metric-label{font-size:9px}
+  .ms-metric strong{font-size:18px}
+  .ms-metric-detail{font-size:9px}
+  .ms-onboarding-person{float:right;margin-top:-30px;padding:0;gap:6px}
+  .ms-person-initials{display:none}
+  .ms-deliverable{padding:6px 0}
+  .ms-deliverable>div{display:block}
+  .ms-deliverable strong{font-size:11px;display:block}
+  .ms-deliverable div>span{font-size:9px}
+  .ms-finance-summary{gap:6px;margin-bottom:6px}
+  .ms-finance-summary .ms-metric{padding:6px;flex-direction:row;align-items:center;justify-content:space-between;gap:8px}
+  .ms-finance-summary .ms-metric strong{font-size:20px}
+  .ms-exception>div{flex-direction:row;gap:8px}
+  .ms-budget{margin-bottom:6px;gap:10px}
+  .ms-budget strong{font-size:26px}
+  .ms-bar-row{margin-top:7px}
+  .ms-bar-meta{margin-bottom:4px}
+  .ms-feedback-highlight strong{font-size:48px}
+  .ms-code-meta,.ms-code{margin-left:-14px;margin-right:-14px}
+  .ms-code-meta{padding:6px 14px}
+  .ms-code{padding:5px 0;font-size:11px;line-height:1.5}
+  .ms-code-line{padding-top:1px;padding-bottom:1px}
+  .ms-checks{margin-top:7px;font-size:10px}
+  .ms-merge-diagram{grid-template-columns:1fr 24px 1fr;gap:8px;padding:0 0 6px}
+  .ms-merge-input,.ms-merge-output{flex-direction:row;gap:8px;padding:7px}
+  .ms-merge-input strong,.ms-merge-output strong{font-size:24px}
+  .ms-merge-input span,.ms-merge-output span{text-align:left;font-size:9px}
+  .ms-support-row{padding:5px 0;font-size:10px}
+  .ms-team .ms-channel-label{padding-top:12px}
+  .ms-teammate{padding-top:3px;padding-bottom:3px}
+  .ms-team{padding-bottom:12px}
+  .ms-reactions{margin-top:7px}
+}
+/* Final presentation proportions and reading rhythm. */
+@media(min-width:641px){
+  .ms-workspace{max-width:920px;grid-template-columns:152px minmax(0,1fr);border-radius:16px}
+  .ms-chapter{padding-left:68px;padding-right:68px}
+  .ms-heading{margin-bottom:30px!important}
+  .ms-heading p{max-width:620px!important}
+  .ms-workspace-name{font-size:15px;padding:0 15px;gap:8px}
+  .ms-channel-title{font-size:16px}
+  .ms-channel-label{padding-left:15px;font-size:12px}
+  .ms-channel-list{padding:0 8px}
+  .ms-channel{font-size:13px;padding-left:12px;gap:8px}
+  .ms-teammate{padding-left:20px;padding-right:18px;font-size:12px}
+  .ms-messages{padding:14px 18px}
+  .ms-message{gap:10px}
+  .ms-avatar{width:34px;height:34px}
+  .ms-meta strong{font-size:13px}
+  .ms-time{font-size:11px}
+  .ms-request,.ms-reply{font-size:13px;line-height:1.55}
+  .ms-agent-message{margin-top:16px}
+  .ms-artifact{padding:12px 14px 0;border-radius:10px}
+
+  .ms-artifact h3{font-size:16px;line-height:1.3;margin-bottom:10px}
+  .ms-deliverable strong{font-size:12px}
+  .ms-deliverable div>span{font-size:10px}
+  .ms-deliverable{padding:7px 0}
+  .ms-artifact-footer{font-size:10px;line-height:1.4}
+  .ms-metric-label,.ms-metric-detail{font-size:10px}
+  .ms-metric strong{font-size:19px}
+  .ms-onboarding-person{float:none;margin:0 0 6px;padding:0;font-size:11px}
+  .ms-exception>div{flex-direction:column;gap:2px}
+  .ms-slack-badge{font-size:12px;padding:6px 10px}
+  .ms-slack-logo{width:18px;height:18px}
+}
+@media(min-width:641px){
+  .ms-onboarding-person{float:right;margin:-29px 0 0 12px;font-size:10px}
+  .ms-deliverable{padding:5px 0}
+  .ms-deliverable strong{font-size:11px}
+  .ms-artifact h3{margin-bottom:8px}
+}
+/* Readable detail text with modest breathing room in every scene. */
+@media(min-width:641px){
+  .ms-messages{padding:16px 20px}
+  .ms-meta{gap:7px;min-height:20px}
+  .ms-meta strong{font-size:14px}
+  .ms-request,.ms-reply{font-size:14px;line-height:1.5}
+  .ms-time{font-size:12px}
+  .ms-app{font-size:10px}
+  .ms-attachment-name{font-size:12px;margin:10px 0 8px}
+  .ms-artifact{padding:14px 16px 0}
+
+  .ms-artifact h3{font-size:17px;line-height:1.35;margin:0 0 10px}
+  .ms-deliverable strong{font-size:12px}
+  .ms-deliverable div>span{font-size:11px;line-height:1.45}
+  .ms-deliverable{padding:7px 0}
+  .ms-artifact-footer{font-size:11px;line-height:1.45;padding:8px 0}
+  .ms-metric-label,.ms-metric-detail{font-size:11px}
+  .ms-metric{padding:8px;gap:4px}
+  .ms-metric strong{font-size:21px}
+  .ms-chart-title{font-size:11px}
+  .ms-chart-days,.ms-chart-legend{font-size:10px}
+  .ms-chart-legend{gap:8px;margin-top:8px}
+  .ms-onboarding-person{float:none;margin:0 0 8px;font-size:11px}
+  .ms-budget>span,.ms-bar-meta,.ms-bar-meta strong{font-size:12px}
+  .ms-exception div strong,.ms-exception div span{font-size:11px}
+  .ms-code{font-size:12px;line-height:1.6}
+  .ms-code-meta,.ms-code{margin-left:-16px;margin-right:-16px}
+  .ms-checks,.ms-issue,.ms-support-row{font-size:11px}
+  .ms-merge-input span,.ms-merge-output span{font-size:11px;line-height:1.4}
+  .ms-reaction{font-size:12px;padding:4px 9px}
+  .ms-preview-label{font-size:11px}
+}
+@media(min-width:641px){
+  .ms-artifact-onboarding{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+  .ms-artifact-onboarding>.ms-deliverable,.ms-artifact-onboarding>.ms-artifact-footer{grid-column:1/-1}
+  .ms-artifact-onboarding>h3{grid-column:1;grid-row:1}
+  .ms-artifact-onboarding>.ms-onboarding-person{grid-column:2;grid-row:1;align-self:center;margin:0 0 6px;white-space:nowrap}
+  .ms-artifact-onboarding .ms-deliverable{padding:6px 0}
+}
+
+/* Keep the illustration readable at its actual display size. */
+@media(min-width:641px){
+  .ms-workspace{max-width:960px;grid-template-columns:160px minmax(0,1fr)}
+  .ms-chapter{padding-left:48px;padding-right:48px}
+  .ms-heading{margin-bottom:32px!important}
+  .ms-heading p{max-width:640px!important}
+  .ms-messages{padding:20px}
+  .ms-request,.ms-reply{font-size:.9375rem;line-height:1.5}
+  .ms-meta strong,.ms-channel{font-size:.875rem}
+  .ms-channel-list{gap:2px}
+  .ms-channel{min-height:30px}
+  .ms-team .ms-channel-label{padding-top:18px;padding-bottom:9px}
+  .ms-teammate{min-height:28px;padding-top:4px;padding-bottom:4px}
+  .ms-avatar{width:36px;height:36px}
+  .ms-message{gap:12px}
+  .ms-agent-message{margin-top:20px}
+  .ms-artifact h3{font-size:1.125rem;line-height:1.35;margin-bottom:12px}
+  .ms-deliverable strong{font-size:.8125rem}
+  .ms-deliverable div>span,.ms-artifact-footer,.ms-metric-label,.ms-metric-detail,
+  .ms-chart-title,.ms-chart-days,.ms-chart-legend,.ms-onboarding-person,
+  .ms-exception div strong,.ms-exception div span,.ms-checks,.ms-issue,.ms-support-row,
+  .ms-merge-input span,.ms-merge-output span{font-size:.75rem}
+  .ms-deliverable div>span,.ms-artifact-footer{line-height:1.5}
+  .ms-metric strong{font-size:1.375rem;font-variant-numeric:tabular-nums}
+  .ms-artifact-onboarding .ms-deliverable{padding:8px 0}
+}
+
+/* Keep desktop conversations at a comfortable reading width, with room for
+   the heading below the fixed site navigation. Let shorter screens scroll. */
+@media(min-width:768px){
+  .ms-chapter{padding:104px clamp(32px,9vw,112px) 24px}
+  .ms-workspace{max-width:840px}
+  .ms-heading{margin-bottom:24px!important}
+  .ms-messages{padding:16px 20px}
+  .ms-agent-message{margin-top:16px}
+}
+
+/* Same phone viewport budget as the opening ProductDemo: the complete frame
+   fits below the site header; long conversations scroll inside, at readable size. */
+@media(max-width:767px){
+  .ms-workspace{display:flex;flex-direction:column;height:min(700px,calc(100svh - 120px - env(safe-area-inset-bottom,0px)));min-height:0;border-radius:14px}
+  .ms-workspace:has(.ms-channel-picker) .ms-sidebar{display:none}
+  .ms-workspace:has(.ms-channel-picker) .ms-channel-title{display:none}
+  .ms-channel-picker{display:block;min-width:0}
+  .ms-chat{flex:1;min-height:0}
+  .ms-chat-header{height:48px;padding-inline:14px}
+  .ms-messages{min-height:0!important;overflow-y:auto;padding:16px 14px;scrollbar-width:thin}
+}
+
+@media(min-width:768px){.ms-channel-picker{display:none}}

@@ -1,0 +1,38 @@
+/* MyClaw home replica — shell styles (fonts, nav helpers, menu layers) */
+@font-face{font-family:'satoshi';src:url('./fonts/Satoshi_Regular-s.p.2oultpqxb_gh9.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'satoshi';src:url('./fonts/Satoshi_Medium-s.p.2gbh8zsgu5xby.woff2') format('woff2');font-weight:500 600;font-style:normal;font-display:swap}
+@font-face{font-family:'satoshi';src:url('./fonts/Satoshi_Bold-s.p.19z5sx2nusz2v.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+html{--font-body:'satoshi','satoshi Fallback',Inter,sans-serif;--font-display:'Aeonik',Inter,sans-serif}
+html,body{height:100%;margin:0}
+body{overflow:hidden;background:#0a0a0a}
+
+#app{position:fixed;inset:0;z-index:1;width:100%;height:100%;border:0;background:#0a0a0a;display:block}
+
+/* layer that hosts the captured menu surfaces */
+#menu-layer{position:fixed;inset:0;z-index:170;pointer-events:none}
+#menu-layer>*{pointer-events:auto}
+
+/* hidden measuring row for the responsive primary nav */
+.nav-measure{position:absolute;left:-9999px;top:0;visibility:hidden;pointer-events:none;display:flex;align-items:center;gap:22px;white-space:nowrap;font-family:var(--font-body);font-size:15px;font-weight:600;letter-spacing:normal;line-height:1.5}
+.nav-measure span{display:inline-flex;align-items:center;gap:4px}
+.nav-measure svg{width:16px;height:16px}
+
+/* popup surface sizing (replaces Radix popper variables) */
+.Pp5XDa_menuSurface{--radix-popover-content-available-width:calc(100vw - 24px);--radix-popover-content-available-height:calc(100vh - 140px)}
+.Pp5XDa_menuSurface[data-state="open"]{animation:menuIn .16s ease-out both}
+@keyframes menuIn{from{opacity:0;transform:translateY(-4px) scale(.97)}to{opacity:1;transform:none}}
+#menu-layer .Pp5XDa_menuSurface{transform-origin:0 0}
+
+/* language menu items */
+#menu-layer [role="menuitem"]{cursor:pointer;display:flex;align-items:center;gap:8px;outline:none}
+#menu-layer [role="menuitem"]:hover,#menu-layer [role="menuitem"]:focus-visible{background:var(--glass-light);color:var(--text-primary)}
+#menu-layer [role="menuitem"] svg{width:16px;height:16px;margin-inline-start:auto;color:var(--accent)}
+
+/* burger open animation */
+#nav-burger span{transition:transform .2s ease,opacity .2s ease}
+#nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+#nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+#nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* keep the logo crisp on the dark theme */
+nav[data-marketing-nav] #nav-logo img{display:block}

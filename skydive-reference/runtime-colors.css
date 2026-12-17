@@ -1,0 +1,8 @@
+/* Preview tokens from globals.css. Pi: pi.dev logo; Hermes: official site theme. */
+:root{
+  --platform-agent-pi-logo: #4d9abf;
+  --platform-agent-hermes-site: #0000f2;
+  --platform-agent-claude-code: #d97757;
+  --platform-agent-codex: #3941ff;
+  --platform-agent-deepseek: #4d6bfe;
+}

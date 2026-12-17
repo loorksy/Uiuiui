@@ -1,0 +1,1 @@
+var e=new WeakMap,t;function n(n,r){return typeof IntersectionObserver>`u`?()=>{}:(t??=new IntersectionObserver(t=>{for(let n of t)e.get(n.target)?.(n.isIntersecting)}),e.set(n,r),t.observe(n),()=>{t?.unobserve(n),e.delete(n)})}export{n as t};

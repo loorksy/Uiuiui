@@ -1,0 +1,87 @@
+/* The same chapter typography and measure as Any Model. Artwork is decorative;
+   every message and the result remain localized, selectable HTML. */
+.mn-chapter {
+  --mn-line: color-mix(in srgb, var(--color-v2-title) 26%, transparent);
+  --mn-bubble: color-mix(in srgb, var(--color-v2-title) 5%, var(--color-marketing-ground));
+  --mn-sage: color-mix(in srgb, var(--color-skydive-green) 65%, var(--color-skydive-yellow));
+  --mn-outline: color-mix(in srgb, var(--mn-sage) 70%, var(--color-v2-title));
+  --mn-paper: color-mix(in srgb, var(--color-skydive-yellow) 10%, var(--color-canvas));
+  --mn-ink: var(--color-marketing-ink);
+  color: var(--color-v2-title);
+  background: var(--color-marketing-ground);
+  font-family: var(--font-sans);
+  position: relative;
+}
+.dark .mn-chapter { --mn-paper: color-mix(in srgb, var(--color-skydive-yellow) 10%, var(--color-v2-title)); --mn-ink: var(--color-marketing-ground); }
+.mn-stage { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.8fr); align-items: center; gap: 40px; padding-block: 96px; min-height: 680px; box-sizing: border-box; }
+.mn-stage .mm-heading { width: auto; max-width: none; }
+.mn-stage .mm-heading h2 { max-width: 12em; text-wrap: balance; }
+.mn-figure { margin: 0; min-width: 0; width: 100%; max-width: 680px; justify-self: end; container-type: inline-size; }
+.mn-story { display: grid; grid-template-columns: 1fr 1fr 1.5fr; align-items: stretch; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.mn-moment { min-width: 0; display: flex; flex-direction: column; align-items: center; padding-block: 22px 0; }
+.mn-when { align-self: stretch; font-family: var(--font-sans); font-size: clamp(13px, 2.1cqw, 18px); line-height: 1.4; font-weight: 500; margin: 0 0 22px; text-align: center; }
+.mn-bubble { --bubble-surface: var(--mn-bubble); --bubble-line: var(--mn-line); position: relative; box-sizing: border-box; margin: 0; padding: 10px 12px; width: 100%; border: 1px solid var(--bubble-line); border-radius: 18px; background: var(--bubble-surface); font-size: clamp(12px, 1.9cqw, 17px); line-height: 1.4; text-align: start; text-wrap: pretty; }
+.mn-bubble::after { content: ''; position: absolute; inset-inline-start: 18px; bottom: -6px; width: 10px; height: 10px; background: var(--bubble-surface); border-inline-start: 1px solid var(--bubble-line); border-bottom: 1px solid var(--bubble-line); transform: skewY(-30deg); }
+.mn-moment:not(.mn-outcome)>.mn-bubble { min-height: 60px; }
+.mn-object { display: block; width: 100%; max-width: 180px; height: auto; aspect-ratio: 1.2; object-fit: contain; margin-block: 36px 12px; }
+.mn-agent { width: 54px; height: 62px; object-fit: contain; display: block; flex: none; }
+.mn-outcome { border: 1px solid var(--mn-outline); border-radius: 24px; padding: 18px 14px 14px; background: color-mix(in srgb, var(--mn-sage) 3%, transparent); }
+.mn-outcome .mn-when { text-align: start; margin-bottom: 18px; }
+.mn-response { display: flex; align-items: center; width: 100%; gap: 8px; margin-block: 16px; }
+.mn-response .mn-agent { width: 40px; height: 50px; }
+.mn-answer { --bubble-surface: color-mix(in srgb, var(--mn-sage) 20%, var(--color-marketing-ground)); --bubble-line: color-mix(in srgb, var(--mn-outline) 60%, transparent); }
+.mn-answer::after { inset-inline-start: -5px; bottom: 12px; transform: rotate(45deg); }
+.mn-poster { box-sizing: border-box; width: 100%; position: relative; isolation: isolate; overflow: hidden; padding: 20px 18px; border-radius: 16px; background: var(--mn-paper); color: var(--mn-ink); }
+.mn-job-eyebrow { position: relative; font-size: clamp(8px, 1.3cqw, 11px); font-weight: 600; letter-spacing: .2em; color: color-mix(in srgb, var(--mn-sage) 50%, var(--mn-ink)); }
+.mn-job-title { position: relative; font-family: var(--font-sans); font-size: clamp(24px, 4.5cqw, 36px); line-height: 1.05; font-weight: 500; letter-spacing: -.035em; margin: 20px 0 16px; text-wrap: balance; overflow-wrap: anywhere; max-width: 7em; }
+.mn-job-details { position: relative; font-size: clamp(13px, 1.9cqw, 17px); line-height: 1.4; margin: 0; }
+.mn-job-details span { display: block; }
+.mn-job-invitation { display: inline-block; margin-top: 20px; font-size: clamp(12px, 1.8cqw, 16px); text-decoration: underline; text-underline-offset: 4px; color: color-mix(in srgb, var(--mn-sage) 45%, var(--mn-ink)); }
+.mn-arrow { display: inline-block; margin-inline-start: 5px; }
+.mn-flourish { position: absolute; width: 100px; height: 80px; inset-inline-end: -35px; top: -45px; border: 1px solid var(--mn-sage); border-radius: 50%; transform: rotate(28deg); z-index: -1; }
+.mn-flourish::after { content: ''; position: absolute; width: 18px; height: 60px; inset-inline-start: 20px; top: 44px; border: 1px solid var(--color-badge-purple-text); border-radius: 50%; transform: rotate(18deg); }
+.mn-caption { color: var(--color-text-muted); text-align: end; font-size: 10px; line-height: 1.5; margin: 16px 0 0; }
+[dir=rtl] .mn-stage .mm-heading { text-align: start; align-items: flex-start; }
+[dir=rtl] .mn-arrow { transform: scaleX(-1); }
+@media (prefers-reduced-motion: no-preference) {
+  .mn-seen .mn-moment { animation: mn-arrive .7s cubic-bezier(.22,1,.36,1) both; }
+  .mn-seen .mn-moment-2 { animation-delay: .12s; }
+  .mn-seen .mn-outcome { animation-delay: .24s; }
+}
+@keyframes mn-arrive { from { opacity: .3; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (width < 1200px) {
+  .mn-stage { grid-template-columns: 1fr; gap: 30px; padding-block: 72px; min-height: 0; }
+  .mn-stage .mm-heading { align-items: center; text-align: center; max-width: 620px; justify-self: center; }
+  .mn-stage .mm-heading h2 { max-width: 15em; }
+  .mn-figure { width: 100%; max-width: 600px; justify-self: center; }
+  [dir=rtl] .mn-stage .mm-heading { align-items: center; text-align: center; }
+}
+@media (width < 600px) {
+  .mn-stage .mm-heading { width: 100%; }
+  #one-memory .home-chapter-title {
+    --chapter-title-size: clamp(22px, 7.5vw, 30px);
+    --chapter-title-leading: 1.25;
+    width: 100%;
+  }
+  .mn-stage { padding-block: 56px; gap: 28px; min-height: 0; }
+  .mn-figure { max-width: 340px; }
+  .mn-story { grid-template-columns: 1fr 1fr; gap: 22px 18px; }
+  .mn-moment { padding-top: 0; }
+  .mn-when { font-size: 13px; margin-bottom: 16px; }
+  .mn-bubble { font-size: 13px; padding: 9px 11px; border-radius: 14px; }
+  .mn-moment:not(.mn-outcome)>.mn-bubble { min-height: 64px; }
+  .mn-object { width: 82%; max-width: 140px; margin-block: 20px 8px; }
+  .mn-agent { width: 44px; height: 50px; }
+  .mn-outcome { grid-column: 1 / -1; width: 100%; max-width: 300px; justify-self: center; padding: 16px; border-radius: 18px; }
+  .mn-outcome .mn-when { margin-bottom: 18px; }
+  .mn-outcome>.mn-bubble { width: 85%; align-self: flex-start; }
+  .mn-response { margin-block: 16px; }
+  .mn-response .mn-agent { width: 34px; height: 42px; }
+  .mn-answer { width: auto; margin-inline-start: auto; }
+  .mn-poster { padding: 22px; border-radius: 13px; }
+  .mn-job-eyebrow { font-size: 10px; }
+  .mn-job-title { font-size: 28px; max-width: 7em; margin-block: 18px; }
+  .mn-job-details { font-size: 14px; }
+  .mn-job-invitation { font-size: 13px; margin-top: 22px; }
+  .mn-caption { text-align: center; font-size: 10px; }
+}

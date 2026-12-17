@@ -1,0 +1,62 @@
+/* Keep scene travel fully native: proximity snapping pulls small gestures back or ahead. */
+.ma-native-scenes{scroll-snap-type:none;scroll-behavior:auto;overflow-anchor:none}
+.ma-native-scenes .ma-flow-scene{
+  position:relative;height:auto!important;min-height:100svh!important;
+  margin-top:0!important;scroll-snap-align:none;
+}
+.ma-native-scenes .ma-flow-scene>div{position:relative!important;top:0!important}
+.ma-flow-overview{display:flex;align-items:center;justify-content:center;padding-block:112px 64px;box-sizing:border-box;background:var(--color-marketing-ground)}
+.ma-flow-overview .ma-overview{position:relative;top:auto;left:auto;transform:none!important;opacity:1!important;--fan:1!important}
+/* Native scroll keeps moving through a short runway while the stage stays in view. */
+.ma-native-scenes .ma-pinned-scene{height:calc(var(--ma-stage-height) + 40svh)!important}
+.ma-native-scenes .ma-pinned-scene>div{position:sticky!important;top:0!important}
+
+/* Preserve hero geometry while bringing the demo up to the portrait captions. */
+.ma-native-scenes #product-demo{position:relative;margin-top:calc(-1 * var(--ma-hero-demo-overlap,0px))}
+
+/* Phone chapters follow their content, independently of the desktop stage height.
+   Each side owns 36px of the 72px chapter separation. Hero/demo keep their geometry. */
+@media(width < 768px){
+  .ma-native-scenes :is(#five-a-overview,#any-agent,#any-agent-team,#any-model,#anytime,#cloud-computer,#cloud-hardware,#anywhere,#any-task,#tools){
+    height:auto!important;min-height:0!important;
+  }
+  .ma-native-scenes :is(#any-agent,#any-agent-team,#any-model,#anytime,#cloud-computer,#cloud-hardware,#anywhere,#any-task,#tools)>div{
+    position:relative!important;top:0!important;height:auto!important;min-height:0!important;
+    padding-block:36px;justify-content:flex-start;
+  }
+  .ma-native-scenes .ma-flow-overview{padding-block:64px 36px}
+  .ma-native-scenes :is(#any-agent,#any-agent-team)>div{
+    height:var(--chapter-stage-height)!important;padding-top:76px;padding-bottom:36px;gap:24px;
+  }
+  .ma-native-scenes :is(#any-agent,#any-agent-team) .home-chapter-copy{gap:16px}
+  .ma-native-scenes :is(#any-model,#anytime,#cloud-computer,#cloud-hardware,#anywhere,#any-task,#tools,#slack) .home-chapter-copy{gap:16px}
+  .ma-native-scenes #any-model .mm-ribbon{padding-top:32px}
+  .ma-native-scenes :is(#anytime,#cloud-computer) .mt-act{
+    position:relative;inset:auto;padding:0;gap:32px;justify-content:flex-start;
+  }
+  .ma-native-scenes :is(#anytime,#cloud-computer) .mm-heading{width:100%;max-width:560px}
+  /* The computer result window extends 139px below its illustration. Its zoom
+     scales this margin too, keeping the following chapter clear on every phone. */
+  .ma-native-scenes #cloud-computer .mt-visual{margin-bottom:139px}
+  /* The visible handset occupies 52% of the source illustration canvas. */
+  .ma-native-scenes #anytime .mt-phone{
+    --mt-phone-width:calc(85vw / .52);margin-top:calc(-.12 * var(--mt-phone-width));
+  }
+  .ma-native-scenes #anywhere>div{gap:32px}
+  .ma-native-scenes #anywhere>div>div{margin-top:0}
+  .ma-native-scenes #anywhere>div>div:last-child{width:calc(85vw / .52);max-width:none}
+  .ma-native-scenes #any-task .mk-stage{gap:32px}
+  .ma-native-scenes #tools .mw-tools-heading{margin-bottom:24px}
+  .ma-native-scenes #tools .mw-tools-content{padding-inline:16px}
+  .ma-native-scenes #slack{padding:36px 16px}
+  .ma-native-scenes #slack .ms-heading{margin-bottom:32px!important}
+  .ma-native-scenes #templates{padding-block:36px}
+  .ma-native-scenes #customer-stories{padding-block:36px}
+  .ma-native-scenes #faq{padding-block:36px}
+}
+/* Match the orbit controller's inclusive 600px breakpoint. */
+@media(max-width:600px){
+  .ma-native-scenes :is(#any-agent,#any-agent-team)>div>div:nth-child(2){
+    scale:.7;transform-origin:top center;margin-bottom:-99px;
+  }
+}

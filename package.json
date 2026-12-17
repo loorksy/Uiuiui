@@ -1,0 +1,14 @@
+{
+  "name": "lonora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lonora interactive landing page with Svix outbound webhooks",
+  "scripts": {
+    "webhooks": "node webhooks/server.js",
+    "send-webhook": "node webhooks/send.js"
+  },
+  "dependencies": {
+    "svix": "2.11.2"
+  }
+}
